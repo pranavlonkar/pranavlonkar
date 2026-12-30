@@ -13,8 +13,6 @@
 
 - 📫 How to reach me **pranavlonkar14@gmail.com**
 
-- ⚡ Fun fact **I enjoy turning complex problems into simple solutions**
-
 <h3 align="left">🤝 Connect with me:</h3>
 
 <p align="left">
